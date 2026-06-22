@@ -1,0 +1,7 @@
+{
+  "bed": 0,
+  "chair": 1,
+  "sofa": 2,
+  "swivelchair": 3,
+  "table": 4
+}
